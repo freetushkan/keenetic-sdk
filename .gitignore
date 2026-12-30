@@ -3,7 +3,8 @@
 .*.swp
 /env
 /dl
-/.config
+/package
+/.11config
 /.config.old
 /bin
 /build_dir
